@@ -1,0 +1,25 @@
+button, 
+input[type="submit"], 
+input[type="button"] {
+ border: 0; 
+ border-radius: 999px; 
+ padding: .8rem 1.25rem; 
+ background: var(--color-forest);
+ color: var(--color-white); 
+ font-weight: 700; 
+ cursor: pointer;
+ transition: transform .2s, background .2s, box-shadow .2s; 
+}
+button:hover,
+ input[type="submit"]:hover,
+ input[type="button"]:hover { 
+    transform: translateY(-2px);
+    background: var(--color-forest-soft);
+    box-shadow: var(--shadow-soft);
+     }
+button:focus-visible, 
+input[type="submit"]:focus-visible, 
+input[type="button"]:focus-visible { 
+    outline: 3px solid var(--color-gold);
+     outline-offset: 3px; 
+    }
