@@ -1,0 +1,12 @@
+body > header {
+  position: relative;
+  padding: 1.5rem max(1.25rem, calc((100% - var(--content-width)) / 2));
+  background: var(--color-white);
+  border-bottom: 1px solid var(--color-line);
+}
+body > header h1 { margin: 0; font-size: clamp(1.8rem, 3vw, 2.5rem); letter-spacing: -.035em; }
+body > header > p { margin: .2rem 0 1.15rem; color: var(--color-muted); font-size: .94rem; }
+nav { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; }
+nav a { display: inline-flex; align-items: center; padding: .58rem .9rem; border-radius: 999px; color: var(--color-forest); font-size: .9rem; font-weight: 650; transition: background .2s, color .2s; }
+nav a:hover, nav a:focus-visible { background: var(--color-cream); color: var(--color-forest-deep); outline: none; }
+nav a:focus-visible { box-shadow: 0 0 0 3px rgba(197,164,109,.45); }
