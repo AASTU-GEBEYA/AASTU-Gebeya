@@ -1,0 +1,18 @@
+
+body > footer {
+    margin-top: 3rem;
+    padding: 2.5rem max(1.25rem, calc((100% - var(--content-width)) / 2));
+    background-color: var(--color-forest-deep);
+    color: rgba(72, 20, 20, 0.82);
+}
+
+body > footer p {
+    max-width: 75ch;
+    margin: 0 0 0.65rem;
+    font-size: 0.9rem;
+}
+
+body > footer p:first-child {
+    color: var(--color-white);
+    font-weight: 700;
+}
