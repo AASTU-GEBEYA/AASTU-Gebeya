@@ -1,0 +1,19 @@
+body:has(main) article 
+{ 
+    margin-block: 1rem; 
+    padding: 1.25rem; 
+    border: 1px solid var(--color-line); 
+    border-radius: var(--radius-md); 
+    background: var(--color-white); 
+}
+body:has(main) article img 
+{ 
+    width: 100%; 
+    max-height: 300px; 
+    object-fit: cover; 
+    border-radius: var(--radius-sm);  
+}
+body:has(main) article h2, body:has(main) article h3 
+{ 
+    color: var(--color-forest); 
+}
