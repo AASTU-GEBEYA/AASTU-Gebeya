@@ -1,0 +1,4 @@
+main > section:has(> h2) { scroll-margin-top: 1.5rem; }
+main > section h2 { margin-bottom: 1rem; }
+main > section article { overflow: hidden; }
+main > section article p { color: var(--color-muted); font-size: .92rem; }
