@@ -1,0 +1,17 @@
+figure 
+{ 
+    margin: 1.25rem 0; 
+}
+figure img 
+{ 
+    background: var(--color-cream); 
+}
+figcaption 
+{ 
+    padding-top: .5rem; 
+    font-size: .85rem; 
+}
+img[width], img[height] 
+{ 
+    height: auto; 
+}
