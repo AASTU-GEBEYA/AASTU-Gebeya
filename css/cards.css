@@ -1,0 +1,5 @@
+article { border-radius: var(--radius-md); }
+article img { border-radius: var(--radius-sm); }
+article a { color: var(--color-terracotta-dark); font-weight: 700; text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 3px; }
+article a:hover { text-decoration-color: currentColor; }
+article strong { color: var(--color-forest); }
