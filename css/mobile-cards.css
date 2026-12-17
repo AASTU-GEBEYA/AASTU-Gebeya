@@ -1,0 +1,19 @@
+@media (max-width: 760px) 
+{
+  main > section article 
+  { 
+    width: auto !important; 
+    display: block !important; 
+    margin: .75rem 0 !important; 
+}
+  main > section:nth-of-type(2) > ul 
+  { 
+    grid-template-columns: 1fr !important; 
+  }
+  table 
+  { 
+    display: block; 
+    overflow-x: auto; 
+    white-space: nowrap; 
+}
+}
