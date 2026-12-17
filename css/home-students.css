@@ -1,0 +1,16 @@
+main > section:nth-of-type(5) article { 
+    display: inline-block; 
+    vertical-align: top;
+    width: calc(33.333% - .8rem);
+    min-height: 150px; 
+    margin: .35rem; 
+    padding: 1.35rem;
+    border: 1px solid var(--color-line);
+    border-radius: var(--radius-md); 
+    background: var(--color-white); 
+    transition: transform .2s, box-shadow .2s;
+ }
+main > section:nth-of-type(5) article:hover { 
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-hover); 
+}
