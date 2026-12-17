@@ -1,0 +1,28 @@
+main > section:nth-of-type(2) {
+    padding-block: 1.5rem;
+}
+
+main > section:nth-of-type(2) > ul {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    padding: 0;
+    list-style: none;
+}
+
+main > section:nth-of-type(2) > ul > li {
+    padding: 1.35rem;
+    border: 1px solid var(--color-line);
+    border-radius: var(--radius-md);
+    background: var(--color-white);
+    box-shadow: var(--shadow-soft);
+    font-weight: 700;
+}
+
+main > section:nth-of-type(2) ul ul {
+    margin-top: .65rem;
+    padding-left: 1.1rem;
+    color: var(--color-muted);
+    font-size: .9rem;
+    font-weight: 400;
+}
