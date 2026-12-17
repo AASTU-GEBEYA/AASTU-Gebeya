@@ -1,0 +1,7 @@
+table { width: 100%; margin-block: 1.25rem; border-collapse: collapse; overflow: hidden; border: 1px solid var(--color-line); border-radius: var(--radius-sm); background: var(--color-white); }
+caption { padding: .8rem; color: var(--color-forest); font-weight: 700; text-align: left; }
+th, td { padding: .8rem 1rem; border-bottom: 1px solid var(--color-line); text-align: left; }
+thead th { background: var(--color-forest); color: var(--color-white); font-size: .88rem; letter-spacing: .02em; }
+tbody tr:nth-child(even) { background: #F8F4ED; }
+tbody tr:hover { background: #F0E7D9; }
+tfoot { color: var(--color-muted); font-weight: 700; }
