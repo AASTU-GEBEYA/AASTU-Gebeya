@@ -1,0 +1,11 @@
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { 
+    scroll-behavior: auto !important; 
+    transition-duration: .01ms !important;
+     animation-duration: .01ms !important;
+     }
+}
+button:disabled, input:disabled, select:disabled, textarea:disabled { 
+    cursor: not-allowed; 
+    opacity: .6; 
+}
