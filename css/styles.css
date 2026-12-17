@@ -4,10 +4,6 @@
 @import url('./footer.css');
 @import url('./buttons.css');
 @import url('./cards.css');
-@import url('./home-cafes.css');
-@import url('./home-students.css');
-@import url('./polish-interactions.css');
-@import url('./home-layout.css');
 @import url('./tables.css');
 @import url('./forms.css');
 @import url('./pages/discover.css');
@@ -18,4 +14,14 @@
 @import url('./mobile-nav.css');
 @import url('./mobile-cards.css');
 @import url('./responsive.css');
-
+@import url('./home-hero.css');
+@import url('./home-categories.css');
+@import url('./home-shops.css');
+@import url('./home-cafes.css');
+@import url('./home-students.css');
+@import url('./home-layout.css');
+@import url('./polish-brand.css');
+@import url('./polish-type.css');
+@import url('./polish-navigation.css');
+@import url('./polish-media.css');
+@import url('./polish-interactions.css');
