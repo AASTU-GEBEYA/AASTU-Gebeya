@@ -1,0 +1,4 @@
+body:has(table) main > section { margin-block: 0 2rem; padding: clamp(1rem,3vw,1.6rem); border: 1px solid var(--color-line); border-radius: var(--radius-md); background: var(--color-white); }
+body:has(table) main > section h2 { color: var(--color-terracotta-dark); }
+body:has(table) figure { margin: 1rem 0; }
+body:has(table) figure img { width: 100%; max-height: 360px; object-fit: contain; background: var(--color-cream); border-radius: var(--radius-md); }
