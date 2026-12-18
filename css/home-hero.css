@@ -1,0 +1,31 @@
+body:has(main) main > section:first-child { 
+	position: relative; 
+	overflow: hidden; 
+	padding: clamp(2rem, 6vw, 5rem); 
+	border: 1px solid var(--color-line); 
+	border-radius: var(--radius-lg); 
+	background: linear-gradient(115deg, #F2E9DC 0%, #FAF7F0 62%, #E7D9C6 100%); 
+}
+body:has(main) main > section:first-child h2 { 
+	max-width: 14ch; 
+	font-size: clamp(2.1rem, 4.5vw, 4rem); 
+}
+body:has(main) main > section:first-child p { 
+	max-width: 62ch; 
+	color: #5F625B; 
+	font-size: 1.05rem; 
+}
+body:has(main) main > section:first-child ul { d
+isplay: flex; 
+flex-wrap: wrap; 
+gap: .65rem; padding: 0; 
+list-style: none; 
+}
+body:has(main) main > section:first-child li { 
+	padding: .55rem .85rem; 
+	border: 1px solid rgba(35,72,61,.14); 
+	border-radius: 999px; 
+	background: rgba(255,255,255,.7); 
+	color: var(--color-forest); 
+	font-size: .88rem; 
+}
