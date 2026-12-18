@@ -1,0 +1,23 @@
+body:has(#sidique) main > section {
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    border: 1px solid var(--color-line);
+    border-radius: var(--radius-md);
+    background: var(--color-white);
+}
+
+body:has(#sidique) main > section h2 {
+    color: var(--color-forest);
+}
+
+body:has(#sidique) main img {
+    width: 100%;
+    max-height: 340px;
+    object-fit: cover;
+    border-radius: var(--radius-md);
+}
+
+body:has(#sidique) table {
+    width: 100%;
+    border-collapse: collapse;
+}
